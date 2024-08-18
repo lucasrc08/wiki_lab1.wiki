@@ -7,7 +7,7 @@
 
 ## [Introducción](Introducción)
 Descripción de las instrucciones, objetivos y planteamiento general del reto del laboratorio # 1.
-## [Descripcion de la Practica](Descripcion de la Practica)
+## [Descripción de la Práctica](Descripción-de-la-Práctica)
 Descripción de la propuesta que permite solucionar el reto, incluyendo la topología usada y las distribución física de la red.
 # Montaje de la red
 Guía para realizar la construcción paso a paso de la red propuesta y la configuración y conexión de todos los dispositivos involucrados.
