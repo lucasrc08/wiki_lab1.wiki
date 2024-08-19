@@ -1,4 +1,4 @@
-## [Acta de Reunion Inicial](Acta-de-Reunion-Inicial)
+# Acta de Reunion Inicial
 **Fecha:** 15 de agosto de 2024  
 **Hora:** 8:45 PM - 9:30 PM  
 **Lugar:** Sala de Reuniones / Teams
@@ -24,7 +24,7 @@
 
 ***
 
-## [Acta de Reunion de Seguimiento](Acta-de-Reunion-de-Seguimiento)
+# Acta de Reunion de Seguimiento
 **Fecha:** 17 de agosto de 2024  
 **Hora:** 2:00 PM - 4:00 PM  
 **Lugar:** Sala de Reuniones / Teams
@@ -73,7 +73,7 @@
 
 ***
 
-## [Acta de Reunion de Cierre](Acta-de-Reunion-de-Cierre)
+# Acta de Reunion de Cierre
 **Fecha:** 19 de agosto de 2024  
 **Hora:** 7:00 PM - 8:30 PM  
 **Lugar:** Sala de Reuniones / Teams
