@@ -1,1 +1,4 @@
 # Planteamiento
+Para desarrollar una solución es importante comprender la estructura del problema, partiendo de la necesidad de generar una conexión entre la casa de Fernando y los servidores de Disney, de manera que puedan ingresar desde cualquier dispositivo de la casa. Para ello se establecieron conexiones de red local en la casa de Fernando, de tal forma que los computadores personales (tanto laptop como desktop) y teléfonos celulares puedan tener acceso a un router que permita la conexión a internet y posteriormente al servidor.
+
+A través de Cisco Packet Tracer realizar la simulación de red en donde nos permita modelar la conexión entre dos redes locales, siento una la casa de Fernando y la otra la red de oficina para Disney. De esta manera, diseñar una simulación de red que nos permita generar las conexiones físicas dentro de cada espacio para obtener la solución más adecuada.
