@@ -17,3 +17,6 @@ Demostración de los resultados y funcionamiento de la red en los dispositivos.
 Acceso a las páginas y archivos pertinentes para ver el resultado de la práctica o para replicar el paso a paso de esta.
 # Video
 **Video del laboratorio: **
+## [Actas de Reunion](Actas-de-Reunion)
+Esta sección contiene las actas de las reuniones del proyecto. A continuación, encontrará enlaces a cada acta.
+[Actas de Reunion](Actas-de-Reunion)
