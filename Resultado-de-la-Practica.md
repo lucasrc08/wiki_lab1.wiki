@@ -13,6 +13,7 @@ En esta práctica, se ha logrado implementar una red doméstica funcional que pe
 # Archivos de la Practica
 En esta seccion podras descargar los archivos de la solucion de red para el reto, ademas, el codigo html de la pagina de Disney
 1. [Descargar Laboratorio I.pkt](../Laboratorio%20I.pkt)
-2. [Ver Disney.html](Disney.html)
+2. [Ver Disney.html](../Disney.html)
+
 
 
